@@ -1,0 +1,17 @@
+# Fins de ligne LF dans le dépôt (cohérent avec .editorconfig), quel que soit l'OS.
+* text=auto eol=lf
+
+# Fichiers binaires : jamais de conversion.
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.gif  binary
+*.webp binary
+*.avif binary
+*.ico  binary
+*.woff binary
+*.woff2 binary
+*.pdf  binary
+*.pptx binary
+*.docx binary
+*.zip  binary

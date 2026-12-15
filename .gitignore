@@ -1,6 +1,68 @@
+# --- Dépendances générées ---
 node_modules/
+vendor/
+
+# --- WordPress Playground (outil secondaire) ---
 .playground/
+
+# --- WordPress / LocalWP : rien du core ni du site local ---
+# Le dépôt ne contient que wordpress/themes/alto et wordpress/plugins/alto-core.
+wp-config.php
+wp-config-local.php
+wp-admin/
+wp-includes/
+wp-content/uploads/
+wp-content/upgrade/
+wp-content/cache/
+wp-content/debug.log
+/app/
+/conf/
+/logs/
+/local-site.json
+
+# --- Bases de données, exports et sauvegardes ---
+*.sql
+*.sql.gz
+*.sqlite
+*.sqlite3
+*.db
+*.bak
+*.backup
+*.old
+*.orig
+*.tmp
+*.zip
+*.tar
+*.tar.gz
+*.wpress
+backups/
+
+# --- Secrets ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+auth.json
+.htpasswd
+
+# --- Journaux et caches ---
 *.log
+.cache/
+.phpunit.result.cache
+.php-cs-fixer.cache
+.eslintcache
+
+# --- Éditeurs ---
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+
+# --- Système ---
 .DS_Store
 Thumbs.db
-.env
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
